@@ -1,4 +1,5 @@
-Find me on |Github|LinkedIn|Twitter|Medium|Gitlab|
+# Find me on 
+# | Github | LinkedIn | Twitter | Medium | Gitlab |
 
 <table>
 <center>
