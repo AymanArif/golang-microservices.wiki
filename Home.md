@@ -2,7 +2,7 @@ Welcome to the golang-microservices wiki! This wiki is information on what topic
 
 # Table of Contents
 - [Restful APIs](#restful)
-- [HTTP Routing and LBing using Envoy](#httP-routing-and-lbing-using-envoy)
+- [Envoy](#envoy)
 - [gRPC](#grpc)
 
 # RESTful
@@ -16,7 +16,8 @@ Welcome to the golang-microservices wiki! This wiki is information on what topic
     - HTTP multi-part request.
     - Gzip compression for HTTP request.
 
-# HTTP Routing and LBing using Envoy
+# Envoy
+1. HTTP Routing and LBing
 
 # gRPC
 1. gRPC and protocol buffers introduction.
