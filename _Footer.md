@@ -1,3 +1,4 @@
+Find me on |Github|LinkedIn|Twitter|Medium|Gitlab|
 
 <table>
 <center>
@@ -8,7 +9,6 @@
     <td align="center"><a href="https://medium.com/@aymanarif"><img src="https://image.flaticon.com/icons/svg/2111/2111505.svg" width="110px;" height="110px;" alt="you"/><br /><b>Medium</b></a></td>
     <td align="center"><a href="https://about.gitlab.com/"><img src="https://bit.ly/2zkGhqo" width="110px;" height="110px;" alt="you"/><br /><b>Gitlab</b></a></td>
 
-https://bit.ly/2zkGhqo
         
    </tr>
 </table>
