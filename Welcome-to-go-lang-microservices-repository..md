@@ -1,4 +1,4 @@
-Welcome to the golang-microservices wiki! This wiki is information on what topics are covered (and to be covered) in this repo.
+Welcome to the golang-microservices wiki! This wiki gives you topics are covered (and to be covered) in this repo.
 
 # Table of Contents
 - [Restful APIs](#restful)
