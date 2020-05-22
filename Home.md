@@ -1,5 +1,10 @@
 Welcome to the golang-microservices wiki! This wiki is information on what topics are covered (and to be covered) in this repo.
 
+# Table of Contents
+- [Restful APIs](#restful)
+- [](#restful)
+- [gRPC](#grpc)
+
 # RESTful
 1. Creating RESTful APIs in Golang.
 2. Automating RESTful APIs with Gorilla framework.
